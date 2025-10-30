@@ -1,0 +1,5 @@
+{
+  "name": "Dental X-Ray Segmenter",
+  "description": "Upload a dental panoramic X-ray to automatically generate a segmentation mask of the teeth. Compare the original and segmented images, overlay the mask with adjustable transparency, and download the result.",
+  "requestFramePermissions": []
+}
